@@ -1,0 +1,575 @@
+{
+  "quality": {
+    "source_rows": 39966,
+    "empty_rows_removed": 0,
+    "duplicates_removed_after_alias_normalization": 18717,
+    "clean_rows": 21249,
+    "post_projection_identical_rows_retained": 4807,
+    "units_in_post_projection_identical_rows": 4842.0,
+    "revenue_usd_in_post_projection_identical_rows": 137539385.46574098,
+    "companies_after_standardization": 34,
+    "quantity_missing_before_fill": 6,
+    "quantity_missing_after_fill": 0,
+    "renault_misaligned_rows_repaired": 27,
+    "chevrolet_niva_anomaly_rows_repaired": 25,
+    "jaguar_i_pace_rows_engine_set_to_zero": 4,
+    "jaguar_i_pace_missing_fuel_inferred_as_electric": 1,
+    "ankai_ev_battery_capacity_rows_set_to_zero": 1,
+    "volkswagen_polo_engine_outlier_rows_repaired": 1,
+    "isuzu_nmr_engine_outlier_rows_repaired": 1,
+    "return_rows": 1,
+    "wholesale_rows_50_plus_units": 16,
+    "country_code_unmapped_rows": 0,
+    "price_sales_reconciliation_max_abs_usd": 0.0006999997422099113
+  },
+  "market": {
+    "records": 21249,
+    "net_units": 35124.0,
+    "revenue_usd": 814122644.5645411,
+    "average_record_sales_usd": 38313.456848065376,
+    "average_unit_price_usd": 27998.984942487034,
+    "median_unit_price_usd": 20700.0,
+    "weighted_average_selling_price_usd": 23178.528771339857,
+    "engine_median_l": 2.0,
+    "engine_mean_l": 2.2916121749221925,
+    "engine_missing_records": 2292,
+    "model_year_distribution_units": {
+      "2011": 1.0,
+      "2013": 1.0,
+      "2014": 2.0,
+      "2016": 28.0,
+      "2017": 206.0,
+      "2018": 7351.0,
+      "2019": 26641.0,
+      "<NA>": 894.0
+    },
+    "model_year_missing_records": 233,
+    "price_p05_usd": 9969.169424,
+    "price_p50_usd": 20700.0,
+    "price_p95_usd": 70932.5677619999,
+    "price_p99_usd": 109785.4986,
+    "price_min_usd": 7100.0,
+    "price_max_usd": 328510.9706,
+    "fuel_missing_records": 1887,
+    "transmission_missing_records": 3814,
+    "drive_missing_records": 2292,
+    "fuel_record_counts": {
+      "F": 18694,
+      "D": 653,
+      "HYB": 10,
+      "E": 5
+    },
+    "transmission_record_counts": {
+      "Автомат": 13679,
+      "Механика": 3756
+    },
+    "drive_record_counts": {
+      "2WD": 10182,
+      "4WD": 8775
+    },
+    "fuel_unit_counts": {
+      "D": 914.0,
+      "E": 5.0,
+      "F": 31086.0,
+      "HYB": 10.0
+    },
+    "transmission_unit_counts": {
+      "Автомат": 17515.0,
+      "Механика": 12378.0
+    },
+    "drive_unit_counts": {
+      "2WD": 18986.0,
+      "4WD": 12622.0
+    },
+    "top_brands_by_units": [
+      {
+        "Brand": "Lada",
+        "Units": 11085.0,
+        "RevenueUSD": 107766678.947374,
+        "Records": 1962
+      },
+      {
+        "Brand": "Hyundai",
+        "Units": 5010.0,
+        "RevenueUSD": 113784215.46931,
+        "Records": 5010
+      },
+      {
+        "Brand": "Toyota",
+        "Units": 3779.0,
+        "RevenueUSD": 156417723.67344,
+        "Records": 3779
+      },
+      {
+        "Brand": "Kia",
+        "Units": 2346.0,
+        "RevenueUSD": 45415000.0,
+        "Records": 823
+      },
+      {
+        "Brand": "Nissan",
+        "Units": 1651.0,
+        "RevenueUSD": 39722742.32606,
+        "Records": 1042
+      },
+      {
+        "Brand": "GAZ",
+        "Units": 1358.0,
+        "RevenueUSD": 23764431.55112,
+        "Records": 1358
+      },
+      {
+        "Brand": "UAZ",
+        "Units": 1215.0,
+        "RevenueUSD": 16868501.586629,
+        "Records": 781
+      },
+      {
+        "Brand": "Renault",
+        "Units": 1193.0,
+        "RevenueUSD": 16066018.10042,
+        "Records": 1193
+      },
+      {
+        "Brand": "Volkswagen",
+        "Units": 1048.0,
+        "RevenueUSD": 21654010.17865,
+        "Records": 486
+      },
+      {
+        "Brand": "Skoda",
+        "Units": 776.0,
+        "RevenueUSD": 19693149.5,
+        "Records": 370
+      }
+    ],
+    "top_models_by_units": [
+      {
+        "Brand": "Lada",
+        "Model": "Granta",
+        "Units": 3663.0,
+        "RevenueUSD": 26664805.263154
+      },
+      {
+        "Brand": "Lada",
+        "Model": "Vesta",
+        "Units": 2650.0,
+        "RevenueUSD": 31081473.68422
+      },
+      {
+        "Brand": "Lada",
+        "Model": "4x4",
+        "Units": 2469.0,
+        "RevenueUSD": 22338600.0
+      },
+      {
+        "Brand": "Lada",
+        "Model": "Largus",
+        "Units": 1682.0,
+        "RevenueUSD": 19161900.0
+      },
+      {
+        "Brand": "Hyundai",
+        "Model": "Tucson",
+        "Units": 1375.0,
+        "RevenueUSD": 36445429.87008
+      },
+      {
+        "Brand": "Hyundai",
+        "Model": "Accent",
+        "Units": 1254.0,
+        "RevenueUSD": 20963488.86554
+      },
+      {
+        "Brand": "Toyota",
+        "Model": "Camry",
+        "Units": 1173.0,
+        "RevenueUSD": 39208845.27962
+      },
+      {
+        "Brand": "Hyundai",
+        "Model": "Creta",
+        "Units": 1054.0,
+        "RevenueUSD": 21112880.06856
+      },
+      {
+        "Brand": "Kia",
+        "Model": "Rio",
+        "Units": 993.0,
+        "RevenueUSD": 13755500.0
+      },
+      {
+        "Brand": "Volkswagen",
+        "Model": "Polo",
+        "Units": 791.0,
+        "RevenueUSD": 12243684.30385
+      }
+    ],
+    "top_regions_by_units": [
+      {
+        "Region": "Алматы",
+        "Units": 7673.0,
+        "RevenueUSD": 239979909.875485
+      },
+      {
+        "Region": "Нур-Султан",
+        "Units": 5679.0,
+        "RevenueUSD": 154101771.573491
+      },
+      {
+        "Region": "Атырау",
+        "Units": 2502.0,
+        "RevenueUSD": 47849601.346533
+      },
+      {
+        "Region": "Караганда",
+        "Units": 2355.0,
+        "RevenueUSD": 45234245.680647
+      },
+      {
+        "Region": "Шымкент",
+        "Units": 2318.0,
+        "RevenueUSD": 46509184.690947
+      },
+      {
+        "Region": "Костанай",
+        "Units": 2211.0,
+        "RevenueUSD": 45514804.889345
+      },
+      {
+        "Region": "Усть-Каменогорск",
+        "Units": 1863.0,
+        "RevenueUSD": 35052935.692322
+      },
+      {
+        "Region": "Уральск",
+        "Units": 1742.0,
+        "RevenueUSD": 33668873.561624
+      },
+      {
+        "Region": "Актобе",
+        "Units": 1422.0,
+        "RevenueUSD": 31748209.640467
+      },
+      {
+        "Region": "Актау",
+        "Units": 1400.0,
+        "RevenueUSD": 27068594.665052
+      }
+    ],
+    "segment_units": {
+      "Внедорожники": 14352.0,
+      "Коммерческие автомобили": 3484.0,
+      "Легковые автомобили": 15097.0,
+      "Минивэны": 1798.0,
+      "Пикапы": 393.0
+    },
+    "monthly": [
+      {
+        "SaleDate": "2019-01-31T00:00:00",
+        "MarketRecords": 1839,
+        "MarketUnits": 2971.0,
+        "MarketRevenue": 68315744.94381,
+        "MercurRecords": 52,
+        "MercurUnits": 58.0,
+        "MercurRevenue": 1430299.92948
+      },
+      {
+        "SaleDate": "2019-02-28T00:00:00",
+        "MarketRecords": 1865,
+        "MarketUnits": 3219.0,
+        "MarketRevenue": 70724720.272231,
+        "MercurRecords": 92,
+        "MercurUnits": 93.0,
+        "MercurRevenue": 2415248.12175
+      },
+      {
+        "SaleDate": "2019-03-31T00:00:00",
+        "MarketRecords": 2176,
+        "MarketUnits": 3568.0,
+        "MarketRevenue": 82390159.881684,
+        "MercurRecords": 62,
+        "MercurUnits": 62.0,
+        "MercurRevenue": 2383403.8594400003
+      },
+      {
+        "SaleDate": "2019-04-30T00:00:00",
+        "MarketRecords": 2625,
+        "MarketUnits": 4314.0,
+        "MarketRevenue": 99833007.279664,
+        "MercurRecords": 68,
+        "MercurUnits": 68.0,
+        "MercurRevenue": 2414052.73675
+      },
+      {
+        "SaleDate": "2019-05-31T00:00:00",
+        "MarketRecords": 2636,
+        "MarketUnits": 4275.0,
+        "MarketRevenue": 105680311.25065,
+        "MercurRecords": 66,
+        "MercurUnits": 66.0,
+        "MercurRevenue": 2351547.35356
+      },
+      {
+        "SaleDate": "2019-06-30T00:00:00",
+        "MarketRecords": 2545,
+        "MarketUnits": 4246.0,
+        "MarketRevenue": 100639368.667158,
+        "MercurRecords": 8,
+        "MercurUnits": 8.0,
+        "MercurRevenue": 756811.0
+      },
+      {
+        "SaleDate": "2019-07-31T00:00:00",
+        "MarketRecords": 2619,
+        "MarketUnits": 4467.0,
+        "MarketRevenue": 103793982.915377,
+        "MercurRecords": 16,
+        "MercurUnits": 16.0,
+        "MercurRevenue": 1307886.0
+      },
+      {
+        "SaleDate": "2019-08-31T00:00:00",
+        "MarketRecords": 2471,
+        "MarketUnits": 4262.0,
+        "MarketRevenue": 95540092.492484,
+        "MercurRecords": 13,
+        "MercurUnits": 13.0,
+        "MercurRevenue": 1031434.03999
+      },
+      {
+        "SaleDate": "2019-09-30T00:00:00",
+        "MarketRecords": 2473,
+        "MarketUnits": 3802.0,
+        "MarketRevenue": 87205256.861483,
+        "MercurRecords": 10,
+        "MercurUnits": 10.0,
+        "MercurRevenue": 1030846.0
+      }
+    ],
+    "peak_month": "2019-07-31",
+    "peak_month_units": 4467.0,
+    "minimum_month": "2019-01-31",
+    "minimum_month_units": 2971.0,
+    "wholesale_units": 1032.0,
+    "wholesale_unit_share_pct": 2.9381619405534676
+  },
+  "mercur_auto": {
+    "records": 387,
+    "net_units": 394.0,
+    "revenue_usd": 15121529.040970001,
+    "record_share_pct": 1.8212621770436255,
+    "unit_share_pct": 1.1217401207151805,
+    "revenue_share_pct": 1.8574018474892346,
+    "average_record_sales_usd": 39073.71845211887,
+    "weighted_average_selling_price_usd": 38379.515332411174,
+    "weighted_price_premium_vs_market_pct": 65.58218906398953,
+    "average_record_sales_vs_market_pct": 1.9843200446995946,
+    "units_by_brand": {
+      "Volkswagen": 294.0,
+      "Porsche": 52.0,
+      "Audi": 48.0
+    },
+    "revenue_by_brand": {
+      "Volkswagen": 6299195.91685,
+      "Porsche": 5113512.69846,
+      "Audi": 3708820.42566
+    },
+    "units_by_region": {
+      "Алматы": 251.0,
+      "Нур-Султан": 51.0,
+      "Атырау": 43.0,
+      "Караганда": 21.0,
+      "Костанай": 14.0,
+      "Уральск": 14.0
+    },
+    "units_by_segment": {
+      "Легковые автомобили": 234.0,
+      "Внедорожники": 145.0,
+      "Коммерческие автомобили": 8.0,
+      "Минивэны": 5.0,
+      "Пикапы": 2.0
+    },
+    "brand_market_share": [
+      {
+        "Brand": "Volkswagen",
+        "MarketUnits": 1048.0,
+        "MarketRevenue": 21654010.17865,
+        "MarketRecords": 486,
+        "MercurUnits": 294.0,
+        "MercurRevenue": 6299195.91685,
+        "MercurRecords": 287.0,
+        "UnitSharePct": 28.053435114503817,
+        "RevenueSharePct": 29.090204839105315
+      },
+      {
+        "Brand": "Porsche",
+        "MarketUnits": 52.0,
+        "MarketRevenue": 5113512.69846,
+        "MarketRecords": 52,
+        "MercurUnits": 52.0,
+        "MercurRevenue": 5113512.69846,
+        "MercurRecords": 52.0,
+        "UnitSharePct": 100.0,
+        "RevenueSharePct": 100.0
+      },
+      {
+        "Brand": "Audi",
+        "MarketUnits": 48.0,
+        "MarketRevenue": 3708820.42566,
+        "MarketRecords": 48,
+        "MercurUnits": 48.0,
+        "MercurRevenue": 3708820.42566,
+        "MercurRecords": 48.0,
+        "UnitSharePct": 100.0,
+        "RevenueSharePct": 100.0
+      }
+    ],
+    "region_market_share": [
+      {
+        "Region": "Алматы",
+        "MarketUnits": 7673.0,
+        "MarketRevenue": 239979909.875485,
+        "MarketRecords": 4905,
+        "MercurUnits": 251.0,
+        "MercurRevenue": 11600584.28655,
+        "MercurRecords": 245.0,
+        "UnitSharePct": 3.2712107389547764,
+        "RevenueSharePct": 4.8339814330995585
+      },
+      {
+        "Region": "Нур-Султан",
+        "MarketUnits": 5679.0,
+        "MarketRevenue": 154101771.573491,
+        "MarketRecords": 3774,
+        "MercurUnits": 51.0,
+        "MercurRevenue": 1502141.14696,
+        "MercurRecords": 51.0,
+        "UnitSharePct": 0.8980454305335447,
+        "RevenueSharePct": 0.974772146758631
+      },
+      {
+        "Region": "Атырау",
+        "MarketUnits": 2502.0,
+        "MarketRevenue": 47849601.346533,
+        "MarketRecords": 1271,
+        "MercurUnits": 43.0,
+        "MercurRevenue": 790024.51333,
+        "MercurRecords": 43.0,
+        "UnitSharePct": 1.7186250999200638,
+        "RevenueSharePct": 1.6510576704882876
+      },
+      {
+        "Region": "Караганда",
+        "MarketUnits": 2355.0,
+        "MarketRevenue": 45234245.680647,
+        "MarketRecords": 1448,
+        "MercurUnits": 21.0,
+        "MercurRevenue": 399332.52073,
+        "MercurRecords": 21.0,
+        "UnitSharePct": 0.89171974522293,
+        "RevenueSharePct": 0.8828101689796725
+      },
+      {
+        "Region": "Уральск",
+        "MarketUnits": 1742.0,
+        "MarketRevenue": 33668873.561624,
+        "MarketRecords": 1055,
+        "MercurUnits": 14.0,
+        "MercurRevenue": 290651.92962,
+        "MercurRecords": 14.0,
+        "UnitSharePct": 0.8036739380022963,
+        "RevenueSharePct": 0.8632659749902859
+      },
+      {
+        "Region": "Костанай",
+        "MarketUnits": 2211.0,
+        "MarketRevenue": 45514804.889345,
+        "MarketRecords": 1400,
+        "MercurUnits": 14.0,
+        "MercurRevenue": 538794.64378,
+        "MercurRecords": 13.0,
+        "UnitSharePct": 0.6331976481230213,
+        "RevenueSharePct": 1.183778871709789
+      }
+    ],
+    "segment_market_share": [
+      {
+        "Segment2013": "Легковые автомобили",
+        "MarketUnits": 15097.0,
+        "MarketRevenue": 239691278.859359,
+        "MarketRecords": 7599,
+        "MercurUnits": 234.0,
+        "MercurRevenue": 5809570.88552,
+        "MercurRecords": 234,
+        "UnitSharePct": 1.5499768165860768,
+        "RevenueSharePct": 2.423772326288441
+      },
+      {
+        "Segment2013": "Внедорожники",
+        "MarketUnits": 14352.0,
+        "MarketRevenue": 430422452.838259,
+        "MarketRecords": 10294,
+        "MercurUnits": 145.0,
+        "MercurRevenue": 8703315.0957,
+        "MercurRecords": 145,
+        "UnitSharePct": 1.0103121516164995,
+        "RevenueSharePct": 2.022040216143294
+      },
+      {
+        "Segment2013": "Коммерческие автомобили",
+        "MarketUnits": 3484.0,
+        "MarketRevenue": 110065928.459473,
+        "MarketRecords": 2589,
+        "MercurUnits": 8.0,
+        "MercurRevenue": 251411.1157,
+        "MercurRecords": 2,
+        "UnitSharePct": 0.2296211251435132,
+        "RevenueSharePct": 0.22841865708930192
+      },
+      {
+        "Segment2013": "Минивэны",
+        "MarketUnits": 1798.0,
+        "MarketRevenue": 22213833.60265,
+        "MarketRecords": 376,
+        "MercurUnits": 5.0,
+        "MercurRevenue": 284190.39884000004,
+        "MercurRecords": 5,
+        "UnitSharePct": 0.27808676307007785,
+        "RevenueSharePct": 1.279339730023446
+      },
+      {
+        "Segment2013": "Пикапы",
+        "MarketUnits": 393.0,
+        "MarketRevenue": 11729150.8048,
+        "MarketRecords": 391,
+        "MercurUnits": 2.0,
+        "MercurRevenue": 73041.54521,
+        "MercurRecords": 1,
+        "UnitSharePct": 0.5089058524173028,
+        "RevenueSharePct": 0.6227351530010912
+      }
+    ],
+    "monthly_units": {
+      "2019-01-31": 58.0,
+      "2019-02-28": 93.0,
+      "2019-03-31": 62.0,
+      "2019-04-30": 68.0,
+      "2019-05-31": 66.0,
+      "2019-06-30": 8.0,
+      "2019-07-31": 16.0,
+      "2019-08-31": 13.0,
+      "2019-09-30": 10.0
+    },
+    "may_to_june_unit_change_pct": -87.87878787878788
+  },
+  "mercur_outlet_sensitivity": {
+    "additional_non_company_rows_at_mercur_named_dealers": 47,
+    "additional_units": 419.0,
+    "additional_revenue_usd": 7993496.172060002,
+    "expanded_units": 813.0,
+    "expanded_revenue_usd": 23115025.213030003,
+    "expanded_unit_share_pct": 2.31465664502904,
+    "expanded_revenue_share_pct": 2.839255899262426
+  }
+}
